@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Stay Hotel</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #4B0082;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #eee;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            margin: 0 15px;
+            color: #4B0082;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 20px;
+        }
+        .rooms {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .room {
+            border: 1px solid #ccc;
+            padding: 15px;
+            width: 30%;
+            box-sizing: border-box;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 8px;
+            margin-bottom: 16px;
+        }
+        button {
+            background-color: #4B0082;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            cursor: pointer;
+        }
+        footer {
+            background-color: #4B0082;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Grand Stay Hotel</h1>
+        <p>Comfort. Luxury. Excellence.</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#rooms">Rooms</a>
+        <a href="#booking">Book Now</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="home">
+        <h2>Welcome to Grand Stay</h2>
+        <p>Experience premium hospitality at the heart of the city. Whether you're traveling for business or leisure, we have everything you need to make your stay memorable.</p>
+    </section>
+
+    <section id="rooms">
+        <h2>Our Rooms</h2>
+        <div class="rooms">
+            <div class="room">
+                <h3>Standard Room</h3>
+                <p>Cozy room with queen-size bed, Wi-Fi, and breakfast.</p>
+                <p>Price: $80/night</p>
+            </div>
+            <div class="room">
+                <h3>Deluxe Room</h3>
+                <p>Spacious room with king-size bed, TV, mini bar, and city view.</p>
+                <p>Price: $120/night</p>
+            </div>
+            <div class="room">
+                <h3>Suite</h3>
+                <p>Luxury suite with living area, bathtub, and complimentary services.</p>
+                <p>Price: $200/night</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking">
+        <h2>Book a Room</h2>
+        <form>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+
+            <label for="room">Room Type:</label>
+            <select id="room" required>
+                <option value="">-- Select Room --</option>
+                <option value="standard">Standard</option>
+                <option value="deluxe">Deluxe</option>
+                <option value="suite">Suite</option>
+            </select>
+
+            <label for="checkin">Check-in Date:</label>
+            <input type="date" id="checkin" required>
+
+            <label for="checkout">Check-out Date:</label>
+            <input type="date" id="checkout" required>
+
+            <button type="submit">Book Now</button>
+        </form>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>📍 123 Luxury Lane, City Center, Country</p>
+        <p>📞 +1 234 567 890</p>
+        <p>📧 info@grandstay.com</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Grand Stay Hotel. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
